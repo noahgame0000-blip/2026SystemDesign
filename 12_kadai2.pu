@@ -1,0 +1,6 @@
+@startuml
+Main --> calclate
+calclate --> geltInput
+geltInput --> calclate
+calclate --> Main 
+@enduml

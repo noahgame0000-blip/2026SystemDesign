@@ -1,0 +1,6 @@
+@startuml
+Client --> Server: データ要求
+Server --> Database: 問い合わせ
+Database--> Server: 結果
+Client <--  Server: データ
+@enduml
